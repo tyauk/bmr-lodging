@@ -1,0 +1,32 @@
+[
+	{
+		"name": "Bender",
+		"hotel": "inn",
+		"room": "206"
+	},
+	{
+		"name": "Cummings",
+		"hotel": "mosaic",
+		"room": "305"
+	},
+	{
+		"name": "Bettio",
+		"hotel": "grand-georgian",
+		"room": "523"
+	},
+	{
+		"name": "Silconi",
+		"hotel": "seasons",
+		"room": "328"
+	},
+	{
+		"name": "Karan",
+		"hotel": "weider-lodge",
+		"room": "210"
+	},
+	{
+		"name": "Yauk",
+		"hotel": "westin",
+		"room": "343"
+	}
+]
